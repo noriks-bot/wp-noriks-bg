@@ -15,7 +15,7 @@ $kn = get_template_directory_uri() . '/img/kidsnest/';
 <!-- ============ 1) Trust marquee (plava traka, vrti se) ============ -->
 <div class="kn-marquee" aria-hidden="true">
   <div class="kn-marquee-track">
-    <?php $kn_ticker = array('ПРЕПОРЪЧАНА ОТ ПЕДИАТРИ','OEKO-TEX® ПЯНА С ПАМЕТ','3-ЗОНОВА СТРУКТУРА','90 НОЩИ ЗА ИЗПРОБВАНЕ','ХИПОАЛЕРГЕННА','ДИШАЩА ПЛЕТКА');
+    <?php $kn_ticker = array('ПРЕПОРЪЧАНА ОТ ПЕДИАТРИ','ПЯНА С ПАМЕТ','3-ЗОНОВА СТРУКТУРА','90 НОЩИ ЗА ИЗПРОБВАНЕ','ХИПОАЛЕРГЕННА','ДИШАЩА ПЛЕТКА');
     for ( $r = 0; $r < 2; $r++ ) { foreach ( $kn_ticker as $t ) { echo '<span class="kn-tick">'.esc_html($t).'</span><span class="kn-dot">•</span>'; } } ?>
   </div>
 </div>

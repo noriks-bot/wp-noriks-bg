@@ -213,17 +213,15 @@ $cd_cases = array(
 
 <!-- ============ 8) Standardi ============ -->
 <section class="ncd-sec ncd-dark">
-  <div class="ncd-wrap ncd-row2">
+  <div class="ncd-wrap">
     <div class="ncd-copy">
       <h2 class="ncd-h2">Произведена по строги стандарти</h2>
       <p>Материалите са тествани за вредни вещества, а пяната е сертифицирана. Дизайнът е създаден по швейцарски стандарти за качество.</p>
       <ul class="ncd-check">
-        <li><strong>OEKO-TEX® STANDARD 100</strong> — без вредни вещества</li>
         <li><strong>CertiPUR-EU</strong> — сертифицирана пяна с памет</li>
         <li><strong>Проектирана в Швейцария</strong>, произведена по европейски стандарти</li>
       </ul>
     </div>
-    <div class="ncd-media"><?php echo $cd_img('cld-certifikati.webp','OEKO-TEX i CertiPUR-EU certifikati'); ?></div>
   </div>
 </section>
 
