@@ -22,6 +22,7 @@ include(get_template_directory() . '/functions/cart-notice.php'); // brez zelene
 include(get_template_directory() . '/functions/thankyou_upsell.php');
 include(get_template_directory() . '/functions/product-page-upsell.php'); // upsell okvir ispod gumba na stranici proizvoda (ACF prekidac)
 include(get_template_directory() . '/functions/sidecart-upsell-modal.php');
+include(get_template_directory() . '/functions/sidecart-mystery.php'); // stranska kosarica: 1x + 2x Mystery тениска namesto crnih bokseric
 include(get_template_directory() . '/functions/cpts.php');
 include(get_template_directory() . '/functions/options.php');
 include(get_template_directory() . '/functions/single_product_mods.php');

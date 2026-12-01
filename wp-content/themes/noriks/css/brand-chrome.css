@@ -993,3 +993,18 @@ body.home .info-banner{border-top:0!important}
   body #mobileMenu .language-selector.mobile-only span{color:#fff!important;font-size:13.5px!important;font-weight:600!important;letter-spacing:.02em}
   body #mobileMenu .language-selector.mobile-only::after{content:"";width:6px;height:6px;margin:-3px 0 0 2px;border-right:1.6px solid #fff;border-bottom:1.6px solid #fff;transform:rotate(45deg)}
 }
+
+/* ===== 1.12.2026 — stran izdelka: poravnava z glavo =====
+   Levi in desni rob drobtinic ter bloka izdelka (galerija + povzetek) sta pri vsaki sirini
+   enaka robu glave (logotip levo, kosarica desno). Prej: glava 31 px, vsebina 20 px, na sirokih
+   zaslonih pa je bila vsebina omejena na 1440 px in je logotip ostal dalec levo od drobtinic.
+   Geometrija glave: .header.navbar padding 16/26 px + .container-header (max 1800 px) padding 15 px. */
+@media (min-width:993px){
+  .nb-drobtine--izdelek,
+  body.single-product #main div.product.type-product{max-width:none;width:100%;margin-left:0;margin-right:0;box-sizing:border-box;
+    padding-left:max(31px,calc((100% - 1842px)/2 + 31px));padding-right:max(41px,calc((100% - 1842px)/2 + 41px))}
+}
+/* telefon: drobtinice na istem robu kot slika in naslov (20 px; prej 15 px) */
+@media (max-width:768px){
+  .nb-drobtine--izdelek{padding-left:20px;padding-right:20px}
+}
